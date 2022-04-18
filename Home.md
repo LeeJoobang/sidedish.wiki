@@ -37,3 +37,10 @@
 `test` : 테스트 코드   
 `docs` : 문서 수정  
 `chore` : 빌드 업무 수정, 패키지 매니저 수정
+
+---
+
+## 일정관리
+- 진행에 따른 일정 변동 가능
+
+![주차별 일정](https://user-images.githubusercontent.com/84652513/163750341-d5fb27ed-ac4e-4c26-94d0-c1c13916ac3d.png)
